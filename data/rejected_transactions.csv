@@ -1,0 +1,8 @@
+transaction_id,rejection_reason,original_record
+TXN004,INVALID_AMOUNT,"{'transaction_id': 'TXN004', 'amount': 'ABC', 'payment_status': 'SUCCESS', 'payment_date': '2026-12-06', 'source': 'GATEWAY'}"
+TXN005,MISSING_AMOUNT,"{'transaction_id': 'TXN005', 'amount': '', 'payment_status': 'SUCCESS', 'payment_date': '2026-12-06', 'source': 'GATEWAY'}"
+TXN006,INVALID_PAYMENT_STATUS,"{'transaction_id': 'TXN006', 'amount': '600.00', 'payment_status': 'COMPLETED', 'payment_date': '2026-12-06', 'source': 'GATEWAY'}"
+TXN007,INVALID_DATE,"{'transaction_id': 'TXN007', 'amount': '800.00', 'payment_status': 'SUCCESS', 'payment_date': '2026/12/07', 'source': 'GATEWAY'}"
+TXN008,MISSING_DATE,"{'transaction_id': 'TXN008', 'amount': '850.00', 'payment_status': 'SUCCESS', 'payment_date': '', 'source': 'GATEWAY'}"
+,MISSING_TRANSACTION_ID,"{'transaction_id': '', 'amount': '900.00', 'payment_status': 'SUCCESS', 'payment_date': '2026-12-07', 'source': 'GATEWAY'}"
+TXN009,INVALID_SOURCE,"{'transaction_id': 'TXN009', 'amount': '950.00', 'payment_status': 'SUCCESS', 'payment_date': '2026-12-07', 'source': 'BANK'}"
